@@ -1,6 +1,6 @@
 # Infection
 
-*A tiny virus spreads through a bouncing crowd: a small simulation built to practice FSMs and 2D physics.*
+*A tiny virus spreads through a bouncing crowd: a small simulation built to prove I understood FSMs and physics.*
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
 ![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.8-512BD4?style=flat)
